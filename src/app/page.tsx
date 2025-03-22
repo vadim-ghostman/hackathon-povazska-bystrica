@@ -4,9 +4,11 @@ import Image from 'next/image';
 import './globals.css';
 import { useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 
 export default function Login() {
   const [passHidden, setPassHidden] = useState(true);
+  const router = useRouter();
 
   return (
     <div className='flex items-end justify-center text-2xl min-h-screen bg-[url("/background.png")]'>
@@ -33,7 +35,7 @@ export default function Login() {
           </div>
 
           <div className='flex flex-col justify-center items-center w-full gap-5'>
-            <div className='flex justify-center items-center bg-[var(--blue-primary)] rounded-[30px] text-center text-[whitesmoke] text-[20px] cursor-pointer font-bold w-full py-[15px] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)]'>
+            <div onClick={() => router.push('/home')} className='flex justify-center items-center bg-[var(--blue-primary)] rounded-[30px] text-center text-[whitesmoke] text-[20px] cursor-pointer font-bold w-full py-[15px] shadow-[0px_4px_4px_0px_rgba(0,0,0,0.25)]'>
               <p>Podtvrdiť</p>
             </div>
             <p className='text-[12px] text-[#8e8e8e]'>Nemáte účet? <Link href="/register" className='text-[var(--blue-primary)] font-bold'>Vytvorte ho</Link></p>

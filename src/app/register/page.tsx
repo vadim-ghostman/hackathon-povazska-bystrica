@@ -5,7 +5,6 @@ import '../globals.css';
 import { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-// import { useRouter } from 'next/router';
 
 const ActiveBall = ({ isActive, number }: { isActive: boolean, number: number }) => {
   return isActive ? (
