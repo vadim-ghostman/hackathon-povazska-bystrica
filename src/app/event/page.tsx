@@ -20,9 +20,9 @@ const Events = () => {
           <div className='flex flex-col gap-[10px] w-full'>
             <div className='flex gap-[20px] justify-between w-full items-center'>
               <h1 className='font-bold text-[28px] text-[var(--blue-primary)]'>Upratatovanie<br/>detského ihriska</h1>
-              <div className='flex flex-col gap-[5px] items-end text-base font-bold'>
-                <p className='text-[#1DCC31]'>12/15 volne</p>
-                <p className='text-[goldenrod3]'>20 bodov</p>
+              <div className='flex flex-col gap-[5px] justify-end text-base font-bold'>
+                <p className='text-[#1DCC31] text-right'>12/15 volne</p>
+                <p className='text-[goldenrod] text-right'>20 bodov</p>
               </div>
             </div>
             <p className='w-full text-left text-sm text-[#8e8e8e]'>20. aprila, 15:00 - 18:30</p>
