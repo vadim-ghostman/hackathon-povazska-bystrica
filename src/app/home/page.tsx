@@ -23,7 +23,7 @@ const Home = () => {
       <div className='flex flex-col gap-[52px]'>
         <div className='flex flex-col items-center justify-center px-[35px] gap-5'>
           <Button link="/topPeople" text='Najaktívnejší ľudia' icon='/top-people.svg'/>
-          <Button text='Najlepšie tímy' icon='/top-groups.svg'/>
+          <Button link="/topTeams" text='Najlepšie tímy' icon='/top-groups.svg'/>
           <Button text='Čítačka' icon='/scanner.svg'/>
         </div>
         <Menubar />
