@@ -126,6 +126,7 @@ export default function Register() {
   const updateState = (newState: number) => {
     if (newState > 0 && newState < 4) {
       setState(newState);
+      return;
     }
     
     router.push('/home');
