@@ -40,7 +40,7 @@ export default function TopTeams() {
               <div className='size-10 shrink-0 flex items-center justify-center'>
                 <img src={`/${index+1}.png`} alt='profile'/>
               </div>
-              <Image src={`/team-image-${index+1}.png`} width={45} height={45} alt='profile'/>
+              <Image src={`/teams-image-${index+1}.png`} width={45} height={45} alt='profile'/>
               <p className='text-24px'>{teams[index]}</p>
             </div>
           ))}
