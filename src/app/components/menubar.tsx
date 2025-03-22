@@ -9,7 +9,7 @@ const Menubar = ({ selected }: { selected?: number }) => {
   const buttons = [
     { link: '/events', icon: '/events.svg', text: 'Events' },
     { link: '#', icon: '/map.svg', text: 'Map' },
-    { link: '#', icon: '/profile.svg', text: 'Profile' },
+    { link: '/', icon: '/profile.svg', text: 'Profile' },
   ]
 
   return (
