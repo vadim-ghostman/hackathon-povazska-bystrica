@@ -4,6 +4,7 @@ import Image from 'next/image';
 import '../globals.css';
 import Link from 'next/link';
 import Menubar from '../components/menubar';
+import { useRouter } from 'next/navigation';
 
 interface EventProps {
   title: string;
@@ -12,8 +13,16 @@ interface EventProps {
 }
 
 const Event = ({ event, image }: { event: EventProps, image: number }) => {
+  const router = useRouter();
+
+  const processEvent = () => {
+    if (image != 1) return;
+
+    router.push('/event');
+  }
+  
   return (
-    <div className='flex gap-[10px] pr-[10px] overflow-hidden items-stretch rounded-[15px] border border-[rgba(6,0,87,0.5)] h-[130px] shadow-[0_4px_4px_0_rgba(0,0,0,0.25)]' >
+    <div onClick={processEvent} className={(image == 1 ? 'bg-amber-100 ' : '') + 'flex gap-[10px] pr-[10px] overflow-hidden items-stretch rounded-[15px] border border-[rgba(6,0,87,0.5)] h-[130px] shadow-[0_4px_4px_0_rgba(0,0,0,0.25)]'} >
       <Image src={`/event-${image}.png`} width={130} height={130} alt='event'/>
       <div className='flex flex-col justify-center gap-[3px]'>
         <h2 className='text-[20px] text-[var(--blue-primary)] font-bold'>{event.title}</h2>
@@ -27,9 +36,9 @@ const Event = ({ event, image }: { event: EventProps, image: number }) => {
 const Events = () => {
   const events = [
     {
-      title: 'Repriza vystavy súťažných...',
-      date: '10. aprila, 16:00 - 19:00',
-      location: 'Kino Mier'
+      title: 'Upratovanie ihriska',
+      date: '20. aprila, 15:00 - 18:30',
+      location: 'Mestský park'
     },
     {
       title: 'Športová súťaž 2025',
@@ -47,11 +56,10 @@ const Events = () => {
       location: 'Aupark'
     },
     {
-      title: 'Upratovanie ihriska',
-      date: '20. aprila, 15:00 - 18:30',
-      location: 'Mestský park'
+      title: 'Repriza vystavy súťažných...',
+      date: '10. aprila, 16:00 - 19:00',
+      location: 'Kino Mier'
     },
-
   ]
   return (
     <div className='flex flex-col items-center justify-end text-2xl min-h-screen bg-[url("/bg-dark.png")] pt-[120px]'>

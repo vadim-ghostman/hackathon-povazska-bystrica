@@ -46,7 +46,7 @@ const TextInput = ({ label, type }: { label: string, type: string }) => {
   return (
     <div className='flex flex-col justify-center w-full'>
       <p className='text-[#818181] text-base'>{label}</p>
-      <input type={type} className='border-b-[2px] border-[#818181] text-black text-[20px] outline-0 focus:outline-0 focus:border-[var(--blue-primary)] z-0'/>
+      <input type={type} className='border-b-[2px] w-full border-[#818181] text-black text-[20px] outline-0 focus:outline-0 focus:border-[var(--blue-primary)] z-0'/>
     </div>
   );
 }
