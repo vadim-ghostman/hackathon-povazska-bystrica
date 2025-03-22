@@ -22,8 +22,8 @@ const Event = ({ event, image }: { event: EventProps, image: number }) => {
   }
 
   return (
-    <div onClick={processEvent} className='flex gap-[10px] pr-[10px] overflow-hidden items-stretch rounded-[15px] border border-[rgba(6,0,87,0.5)] h-[130px] shadow-[0_4px_4px_0_rgba(0,0,0,0.25)]' >3
-      <Image src={`/event-${image}.png`} width={130} height={130} alt='event'/>
+    <div onClick={processEvent} className='flex gap-[10px] pr-[10px] overflow-hidden items-stretch rounded-[15px] border border-[rgba(6,0,87,0.5)] h-[130px] shadow-[0_4px_4px_0_rgba(0,0,0,0.25)]' >
+      <Image src={`/event-${image}.png`} width={130} height={130} alt='event' className='shrink-0'/>
       <div className='flex flex-col justify-center gap-[3px]'>
         <h2 className='text-[20px] text-[var(--blue-primary)] font-bold'>{event.title}</h2>
         <p className='text-[12px] text-[#8e8e8e]'>{event.date}</p>
@@ -84,7 +84,7 @@ const Events = () => {
             ))}
           </div>
         </div>
-        <p className='text-[12px] text-[#8e8e8e] text-center'>Nenasiel si, čo hľadal?<br/><Link href="/" className='text-[var(--blue-primary)] font-bold'>Ponúkni aktivitu</Link></p>
+        <p className='text-[12px] text-[#8e8e8e] text-center'>Nenasiel si, čo hľadal?<br/><Link href="/activityIdea" className='text-[var(--blue-primary)] font-bold'>Ponúkni aktivitu</Link></p>
       </div>
       <div className='h-[50px] bg-[whitesmoke] w-full'/>
       <div className='fixed bottom-0 w-full'>

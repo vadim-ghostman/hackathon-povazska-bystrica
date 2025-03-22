@@ -48,7 +48,7 @@ const Events = () => {
               <Image src='/top-groups.svg' width={30} height={30} alt='group'/>
             </div>
           </div>
-          <p className='text-[12px] text-[#8e8e8e]'>Mate otazky? <Link href="/home" className='text-[var(--blue-primary)] font-bold'>Kontaktovať organizatora</Link></p>
+          <p className='text-[12px] text-[#8e8e8e]'>Mate otazky? <Link href="/eventContact" className='text-[var(--blue-primary)] font-bold'>Kontaktovať organizatora</Link></p>
         </div>
       </div>
       <div className='h-[50px] bg-[whitesmoke] w-full'/>

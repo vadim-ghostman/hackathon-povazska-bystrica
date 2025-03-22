@@ -14,7 +14,7 @@ const Button = ({ text, icon }: { text: string, icon: string }) => {
 const Home = () => {
   return (
     <div className='flex min-h-screen flex-col justify-between bg-[url("/back-main.png")] bg-cover pt-[210px]'>
-      <h1 className='text-[whitesmoke] text-[32px] font-bold text-center'>Vitajte v<br/><span className='text-red-600'>Povazskej Bystrici</span></h1>
+      <h1 className='text-[whitesmoke] text-[32px] font-bold text-center'>Vitajte v<br/><span className='text-red-600'>Považskej Bystrici</span></h1>
       
       <div className='flex flex-col gap-[52px]'>
         <div className='flex flex-col items-center justify-center px-[35px] gap-5'>
